@@ -4,10 +4,18 @@
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=rezaharisz&?includeForks=true&layout=compact&theme=synthwave)
 
-## Reach me via 👇
+ ## 📫 Reach me via
 
-[![Linkedin](https://img.shields.io/badge/LinkedIn-blue.svg?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/rezaharisz)
-[![Youtube](https://img.shields.io/badge/Youtube-red.svg?style=for-the-badge&logo=youtube)](https://www.youtube.com/channel/UCzeO_1alwpjvbAGNnWJUtcQ)
-[![Instagram](https://img.shields.io/badge/Instagram-gray.svg?style=for-the-badge&logo=instagram)](https://www.instagram.com/rezaharisz)
-[![Blogger](https://img.shields.io/badge/Blogger-white.svg?style=for-the-badge&logo=blogger)](https://segudangilmu69.blogspot.com)
-[![Facebook](https://img.shields.io/badge/Facebook-lavender.svg?style=for-the-badge&logo=facebook)](https://www.facebook.com/reza.parkirningdalanan)
+  <p align="left">
+    <a href="https://www.linkedin.com/in/rezaharisz" target="_blank">
+      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
+  alt="LinkedIn" />
+    </a>
+    <a href="https://www.instagram.com/rezaharisz" target="_blank">
+      <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"
+  alt="Instagram" />
+    </a>
+    <a href="mailto:rezaharis32@gmail.com">
+      <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+    </a>
+  </p>
