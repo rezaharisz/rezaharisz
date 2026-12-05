@@ -1,4 +1,4 @@
-name: Profile assets
+  name: Profile assets
   on:
     schedule:
       - cron: "0 0 * * *"
