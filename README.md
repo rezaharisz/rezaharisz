@@ -18,6 +18,7 @@
   />
     <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white"
   alt="Android Studio" />
+    <img src="https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white" alt="Xcode" />
     <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"
   alt="Node.js" />
     <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge" alt="C#" />
