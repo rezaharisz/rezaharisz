@@ -6,25 +6,6 @@
   - 🌙 Best work happens at 2 AM. Worst work also happens at 2 AM
   - 🎯 Goal: write code so clean that future me doesn't curse past me
 
-  ### 🛠️ Tech stack
-  <p align="left">
-    <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"
-  alt="JavaScript" />
-    <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"
-  alt="TypeScript" />
-    <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"
-  alt="React Native" />
-    <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin"
-  />
-    <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white"
-  alt="Android Studio" />
-    <img src="https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white" alt="Xcode" />
-    <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"
-  alt="Node.js" />
-    <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge" alt="C#" />
-    <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET" />
-  </p>
-
   ### 🚀 Featured project
 
   <h3>♻️ <a href="https://github.com/rezaharisz/JejakPlastik">JejakPlastik</a></h3>
@@ -49,6 +30,25 @@
     <img alt="Contribution snake" src="https://raw.githubusercontent.com/rezaharisz/rezaharisz/output/github-snake.svg"
   />
   </picture>
+
+  ### 🛠️ Tech stack
+  <p align="left">
+    <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"
+  alt="JavaScript" />
+    <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"
+  alt="TypeScript" />
+    <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"
+  alt="React Native" />
+    <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin"
+  />
+    <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white"
+  alt="Android Studio" />
+    <img src="https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white" alt="Xcode" />
+    <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"
+  alt="Node.js" />
+    <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge" alt="C#" />
+    <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET" />
+  </p>
 
  ### 📫 Reach me via
   <p align="left">
