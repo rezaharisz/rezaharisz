@@ -1,10 +1,9 @@
   <h1 align="center">Hi, I'm Reza 👋</h1>
   
   ### 🧑‍💻 About me
-  - 🍜 Powered by **Mie Ayam** and **Nasi Goreng**. Code quality depends on which one I had for lunch
+  - 🍜 Powered by **Mie Ayam** and **Nasi Goreng**
   - ☕ Fueled by Es Teh Manis. It's not a drink, it's a dependency
   - 🌙 Best work happens at 2 AM. Worst work also happens at 2 AM
-  - 🎯 Goal: write code so clean that future me doesn't curse past me
 
   ### 🚀 Featured project
 
