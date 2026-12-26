@@ -5,12 +5,6 @@
   - ☕ Fueled by Es Teh Manis. It's not a drink, it's a dependency
   - 🌙 Best work happens at 2 AM. Worst work also happens at 2 AM
 
-  ### 🚀 Featured project
-
-  <h3>♻️ <a href="https://github.com/rezaharisz/JejakPlastik">JejakPlastik</a></h3>
-
-  **Plastic traceability on Solana, from household to recycler.**
-
   ### 📊 GitHub stats
   <p align="center">
     <img src="https://streak-stats.demolab.com/?user=rezaharisz&theme=synthwave&hide_border=true" alt="GitHub streak" />
